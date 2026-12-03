@@ -1,4 +1,31 @@
 measure,count,table,date
+Drop-in Center Clients Served,167,single_adults,2026-12-01
+Drop-in Center Overnight Census,93,single_adults,2026-12-01
+Faith Bed Census,0,single_adults,2026-12-01
+Outreach Contacts,464,single_adults,2026-12-01
+Outreach Placements,62,single_adults,2026-12-01
+Safe Haven Utilization,2056,single_adults,2026-12-01
+Veterans In Short-term Housing,163,single_adults,2026-12-01
+Criminal Justice Short-term Housing,NA,single_adults,2026-12-01
+Families with Children Requesting Temporary Housing,165,family_intake,2026-12-01
+Adult Families Requesting Temporary Housing,24,family_intake,2026-12-01
+Families Placed in Overnight Accommodations,0,family_intake,2026-12-01
+Families w/children at PATH Overnight (pre 10PM),0,family_intake,2026-12-01
+Adults,55685,total_shelter_census,2026-12-01
+Children,27380,total_shelter_census,2026-12-01
+Total Individuals,83065,total_shelter_census,2026-12-01
+Man / Boy,19942,total_single_adults,2026-12-01
+Woman / Girl,7565,total_single_adults,2026-12-01
+Total Single Adults,27507,total_single_adults,2026-12-01
+Families,16061,families_with_children,2026-12-01
+Adults,23125,families_with_children,2026-12-01
+Children,27380,families_with_children,2026-12-01
+Individuals,50505,families_with_children,2026-12-01
+Families,2316,adult_families_census,2026-12-01
+Individuals,5053,adult_families_census,2026-12-01
+(Adults),NA,adult_families_census,2026-12-01
+Single Adults,29819,combined_total_single_adults,2026-12-01
+Total Individuals,85377,combined_total_shelter_census,2026-12-01
 Drop-in Center Clients Served,318,single_adults,2026-11-30
 Drop-in Center Overnight Census,234,single_adults,2026-11-30
 Faith Bed Census,0,single_adults,2026-11-30

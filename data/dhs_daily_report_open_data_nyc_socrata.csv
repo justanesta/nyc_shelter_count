@@ -1,4 +1,8 @@
 date_of_census,measure,count,table
+2026-12-22,total_individuals_in_shelter,81988,DHS daily census
+2026-12-22,total_single_adults_in_shelter,27443,DHS daily census
+2026-12-22,families_with_children_in_shelter,15794,DHS daily census
+2026-12-22,adult_families_in_shelter,2284,DHS daily census
 2026-12-21,total_individuals_in_shelter,82262,DHS daily census
 2026-12-21,total_single_adults_in_shelter,27517,DHS daily census
 2026-12-21,families_with_children_in_shelter,15843,DHS daily census

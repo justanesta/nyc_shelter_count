@@ -137,9 +137,9 @@ unique_by_agency_new <- read.socrata("https://data.cityofnewyork.us/resource/jiw
   mutate_at(vars(category:facility_or_program_type), ~str_trim(str_replace_all(.x, "[0-9]", ""), side = "both")) %>% 
   filter(category == "Total number of individuals utilizing city-administered facilities") %>% 
   mutate(data_period = if_else(data_period == 202301 & agency == "Department of Youth and Community Development (DYCD)", 202401, data_period)) %>% #fix year typo
-  filter(!(is.na(data_period_notes) & data_period == "202409" & agency == "Department of Homeless Services (DHS)" & 
-             category == "Total number of individuals utilizing city-administered facilities" & 
-             facility_or_program_type == "DHS-administered facilities")) %>% #duplicate row in admin data
+  # filter(!(is.na(data_period_notes) & data_period == "202409" & agency == "Department of Homeless Services (DHS)" & 
+  #            category == "Total number of individuals utilizing city-administered facilities" & 
+  #            facility_or_program_type == "DHS-administered facilities")) %>% #duplicate row in admin data # 12.28.26 it is fixed and commented this out
   group_by(agency, data_period) %>% 
   mutate(agency_abb = tolower(gsub("[()]", "", str_extract(agency, "\\([^)]+\\)"))),
          count = case_when(agency_abb == "dhs" & 

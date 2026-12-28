@@ -9,7 +9,7 @@ library(stringr)
 library(httr)
 library(tidyr)
 
-DW_API <- Sys.getenv("DW_API_KEY")
+DW_API <- Sys.getenv("DW_API_KEY") #patrick you have this in google keep if you forget
 
 ## Function to republish chart via Datawrapper API ##
 republish_chart <- function(API_KEY, chartID, data, subtitle = NULL, 
